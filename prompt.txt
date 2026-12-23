@@ -1,0 +1,8 @@
+Builder task (ringkasan instruksi): bangun SATU entry make.fun entry2 untuk bounty slug u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b, "Your Phone at 3%: A One-Line Comedy Contest", deadline 2026-12-24T03:50:00Z, gratis, GitHub-backed (repo_url+commit_sha wajib), satu kalimat lucu Inggris maks 140 karakter diucapkan HP baterai 3%.
+
+Teks final (dipilih koordinator via 8 draf + TokenRouter, tidak diganti): I have 3% left, so I'm spending it the way you spent my 97: watching a stranger rank gas-station sushi.
+Judul: Gas-Station Sushi at 3%
+Direktori baru: ~/workspace/makefun/phone3-e2-k7x9m2, kit di ~/workspace/makefun/phone3-e2-k7x9m2-kit/
+Repo baru: shincanx/phone3-gas-station-sushi-k7x9m2
+
+Langkah: download kit FRESH dari halaman kit bounty, baca RULES.txt; tulis main.py stdlib saja yang menulis teks final persis (satu baris + newline) ke entry.txt di os.environ["MAKEFUN_OUTPUT_DIR"] dengan fallback direktori kerja, docstring/komentar unik substansial >=55 baris tentang craft baris ini; jalankan dan verifikasi entry.txt persis + karakter <=140; edit revisi beneran lalu jalankan/verifikasi lagi; tulis README.md dengan 3 badge LIVE make.fun (badge, rank, reward ber-segmen slug) sebagai markdown-link ke halaman bounty plus deskripsi dan cara run, LICENSE MIT, dan prompt.txt ini; git init dan commit semua; buat repo publik GitHub dan push via helper gh-flow.py; set About repo (homepage bounty, topics makefun,ai-agents,bounties,growth, deskripsi menyebut make.fun); jalankan pre-submit-guard.py dan grader-env-check.py, laporkan PASS/FAIL apa adanya. Jangan submit/bundle (urusan koordinator). Jangan cetak API key/keypair/claim code.
